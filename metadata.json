@@ -1,0 +1,8 @@
+{
+  "name": "KrishiSahay AI",
+  "description": "Smart digital assistant for farmers powered by Gemini 3. Features high-accuracy crop diagnosis (Pro 3), search-grounded market prices (Flash 3), and instant farming advice (Flash Lite).",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
